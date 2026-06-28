@@ -1,0 +1,11 @@
+1. ingress-nginx
+2. harbor
+3. postgres
+4. redis
+5. rabbitmq
+6. minio
+7. vault
+8. prometheus
+9. grafana
+10. loki
+11. jaeger
